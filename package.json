@@ -1,0 +1,22 @@
+{
+  "name": "rcmiga",
+  "version": "1.0.0",
+  "author": "Milos Petrasinovic <mpetrasinovic@pr-dc.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PR-DC/rcmiga.git"
+  },
+  "description": "Real-coded mixed-integer genetic optimization with nonlinear constraints and Node.js worker threads",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts", "lib", "examples"],
+  "keywords": ["genetic-algorithm", "optimization", "mixed-integer", "nonlinear", "worker-threads"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "coverage": "node --experimental-test-coverage --test",
+    "prepack": "npm test && npm run examples",
+    "examples": "node examples/benchmarks.js"
+  },
+  "license": "UNLICENSED"
+}
